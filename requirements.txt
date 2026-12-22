@@ -108,7 +108,7 @@ SQLAlchemy==2.0.43
 # ===============================================
 # NETWORKING & COMMUNICATION
 # ===============================================
-dnspython==2.8.0
+dnspython==2.9.2
 idna==3.10
 charset-normalizer==3.4.3
 
